@@ -1,0 +1,13 @@
+#!/bin/bash
+read -p "enter a value: " a
+read -p "enter b value: " b
+echo "operations for value (+,-,*,/,%)"
+read -p "enter operation here: " op
+
+case $op in
+  +) echo "a+b = $((a+b))";;
+  -) echo "a-b = $((a-b))";;
+  /) echo "a/b = $((a/b))";;
+  %) echo "a%b = $((a%b))";;
+  *) echo "a*b = $((a*b))";;
+esac
